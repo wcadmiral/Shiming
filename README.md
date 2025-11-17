@@ -1,0 +1,2 @@
+# Shiming
+funny discord bot
